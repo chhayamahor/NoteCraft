@@ -9,7 +9,7 @@ export function Loading({ label = "Loading your notes…" }: { label?: string })
 
 export function DashboardSkeleton() {
   return (
-    <div className="space-y-6" aria-label="Loading notes">
+    <div className="space-y-6 y-6" aria-label="Loading notes">
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
         {[0, 1, 2].map((item) => (
           <div
